@@ -1,0 +1,153 @@
+.wrapper {}
+
+.main_title {
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.menu_item_title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #008BCE;
+}
+
+.about_featured_image {
+    width: 500px;
+    height: auto;
+    object-fit: cover;
+}
+
+.sub_main_title {
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.description {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+
+
+.scroll_custom::-webkit-scrollbar {
+    width: 6px;
+}
+
+.scroll_custom::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.4);
+    border-radius: 6px;
+}
+
+.scroll_custom::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+
+@media (min-width: 640px) {
+    /* sm */
+}
+
+@media (min-width: 768px) {
+    /* md */
+}
+
+@media (min-width: 1024px) {
+    .wrapper {
+        padding-top: 1.5rem;
+        padding-bottom: 0.5rem;
+        padding-left: 0.8rem;
+    }
+}
+
+@media (min-width: 1280px) {
+
+    .main_title {
+        font-size: 26px;
+        font-weight: 400;
+    }
+
+    .sub_main_title{
+        display: none;
+    }
+
+    .about_featured_image {
+        display: none;
+        width: 250px;
+        height: auto;
+        object-fit: cover;
+    }
+    
+
+    .wrapper {
+        padding-top: 2.5rem;
+        padding-bottom: 2.5rem;
+        padding-left: 5rem;
+    }
+
+    .scroll_custom {
+        overflow-y: auto;
+        max-height: 200px;
+
+        /* px-2 = 0.5rem */
+        padding-right: 0.5rem;
+    }
+}
+
+@media (min-width: 1536px) {
+    .main_title {
+        font-size: 32px;
+        font-weight: 400;
+    }
+
+    .menu_item_title {
+        display: block;
+        font-size: 16px;
+        font-weight: 600;
+        color: #008BCE;
+    }
+
+    .about_featured_image {
+        display: block;
+        width: 350px;
+        height: auto;
+        object-fit: cover;
+    }
+
+    .sub_main_title {
+        font-size: 21px;
+        font-weight: 400;
+    }
+
+    .description {
+        font-size: 16px;
+        font-weight: 400;
+    }
+
+
+}
+
+@media (min-width: 1920px) {
+
+    .main_title {
+        font-size: 32px;
+        font-weight: 400;
+    }
+
+    .about_featured_image {
+        display: block;
+        width: 350px;
+        height: auto;
+        object-fit: cover;
+    }
+}
+
+
+@media (min-width: 1600px) {
+    .scroll_custom {
+        overflow-y: unset;
+        max-height: unset;
+
+        /* px-2 = 0.5rem */
+        padding-right: 0.5rem;
+    }
+}

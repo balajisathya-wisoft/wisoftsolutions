@@ -1,0 +1,223 @@
+.container {
+  max-width: 100%;
+  padding: 1rem;
+  margin: 0 auto;
+  border-radius: 8px;
+  padding-top: 3rem;
+}
+
+.content {
+  text-align: center;
+  padding: 1rem;
+}
+
+.imageWrapper img {
+  cursor: pointer;
+  width: 100%;
+  max-width: 1200px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  object-fit: cover;
+}
+
+@media (max-width: 600px) {
+  .imageWrapper img {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+.ctaWrapper {
+  margin-top: 1.5rem;
+}
+
+.primaryBtn {
+  background-color: #004295;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+  display: inline-block;
+  border: none;
+  cursor: pointer;
+}
+
+.primaryBtn:hover {
+  background-color: #003372;
+}
+
+/* Modal Styles */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100000;
+  padding: 0 1rem;
+}
+
+.modalContent {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 400px;
+  text-align: left;
+  box-sizing: border-box;
+  margin: 1rem;
+}
+
+@media (min-width: 1024px) {
+  .modalContent {
+    max-width: 500px;
+  }
+  .primaryBtn {
+    padding: 1rem 3rem;
+  }
+}
+
+h2.main_title {
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+  color: #333;
+}
+
+.formGroup {
+  margin-bottom: 5px;
+}
+
+label.lables {
+  display: block;
+  margin-bottom: 0.2rem;
+  font-weight: 500;
+  font-size: 13px;
+  color: #333;
+}
+
+input.inputs {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+input.inputs:focus {
+  border-color: #ff5c35;
+  outline: none;
+}
+
+.invalid {
+  border-color: red;
+}
+
+.error {
+  color: red;
+  font-size: 10px;
+  margin-top: 0.25rem;
+  display: block;
+}
+
+.formButtons {
+  gap: 7px;
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.submitBtn {
+  background-color: #ff5c35;
+  color: white;
+  padding: 0.5em 1.5em;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.submitBtn:hover {
+  background-color: #ff4a24;
+}
+
+.closeBtn {
+  background-color: #ccc;
+  color: #333;
+  padding: 0.5em 1.5em;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.closeBtn:hover {
+  background-color: #bbb;
+}
+
+.successMessage {
+  background-color: #dff0d8;
+  color: #3c763d;
+  border: 1px solid #d6e9c6;
+  border-radius: 5px;
+  padding: 15px;
+  margin-top: 20px;
+  text-align: center;
+  font-size: 16px;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.successMessage.fadeOut {
+  opacity: 0;
+}
+
+/* Responsive for mobile */
+@media (max-width: 600px) {
+  .container {
+    padding: 1rem;
+  }
+
+  .submitBtn,
+  .closeBtn {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+
+  .modalContent {
+    max-width: 90%;
+    padding: 1rem;
+  }
+  .primaryBtn {
+    padding: 0.5rem 1rem;
+  }
+}
+
+/* Medium screens */
+@media (min-width: 768px) {
+  .container {
+    max-width: 720px;
+  }
+
+  .submitBtn,
+  .closeBtn {
+    width: auto;
+  }
+  .primaryBtn {
+    padding: 1rem 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 960px;
+  }
+  .primaryBtn {
+    padding: 1rem 3rem;
+  }
+}

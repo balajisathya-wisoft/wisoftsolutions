@@ -1,0 +1,367 @@
+.heroSection {
+  background-color: var(--primary);
+  position: relative;
+  overflow: hidden;
+}
+
+.content_wrapper {
+  padding-top: 15rem;
+  padding-bottom: 4rem;
+}
+
+.content_wrapper h1 {
+  font-size: 1.8rem;
+  font-weight: 500;
+}
+
+.ball_Wrapper {
+  width: 600px;
+  height: 600px;
+  pointer-events: none;
+
+}
+
+.Subtitle {
+  font-size: 14px;
+}
+
+.ballGlow {
+  position: absolute;
+  top: 6%;
+  left: 53%;
+  transform: translate(-50%, -50%);
+  width: 154%;
+  height: 104%;
+  border-radius: 147%;
+  background: radial-gradient(closest-side, #008BCECC, transparent 80%);
+  z-index: -1;
+  pointer-events: none;
+  filter: blur(60px);
+}
+
+.ball_image {
+  animation: spinSlow 18s linear infinite;
+  object-fit: contain;
+  color: transparent;
+  position: absolute;
+  top: -22%;
+  left: 37%;
+  width: 46%;
+}
+
+.item1 {
+  top: 2%;
+  left: 16%;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 14px;
+}
+
+.item2 {
+  top: 12%;
+  left: 16%;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 14px;
+}
+
+.item3 {
+  top: 7%;
+  left: 44%;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 14px;
+}
+
+.item4 {
+  top: 19%;
+  left: 32%;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 14px;
+}
+
+@keyframes spinSlow {
+  0% {
+    transform: translateX(-50%) rotate(0deg);
+  }
+
+  100% {
+    transform: translateX(-50%) rotate(180deg);
+  }
+}
+
+/* @keyframes spinSlow {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+} */
+
+.animate-spin-slow {
+  animation: spinSlow 18s linear infinite;
+}
+
+
+
+
+
+@media (min-width: 481px) {
+  .item1 {
+    top: 2%;
+    left: 10%;
+    border-radius: 6px;
+  }
+
+  .item2 {
+    top: 11%;
+    left: 13%;
+    border-radius: 6px;
+  }
+
+  .item3 {
+    top: 15%;
+    left: 39%;
+    border-radius: 6px;
+  }
+
+  .item4 {
+    top: 6%;
+    left: 39%;
+    border-radius: 6px;
+  }
+
+
+  .ball_image {
+    left: 36%;
+    width: 56%;
+    top: -28%;
+  }
+
+}
+
+@media (min-width: 769px) {
+  .item1 {
+    top: 6%!important;
+    left: -2%;
+    border-radius: 6px;
+  }
+
+  .item2 {
+    top: 15%;
+    left: 10%;
+    border-radius: 6px;
+  }
+
+  .item3 {
+    top: 15%;
+    left: 40%;
+    border-radius: 6px;
+  }
+
+  .item4 {
+    top: 6%;
+    left: 52%;
+    border-radius: 6px;
+  }
+
+  .ball_image {
+    width: 66%;
+    top: -41%;
+  }
+}
+
+@media (min-width: 1025px) {
+
+  .content_wrapper h1 {
+    font-size: 2.5rem;
+    font-weight: 500;
+  }
+
+  .item1 {
+    top: 6%;
+    left: -9%;
+    border-radius: 6px;
+  }
+
+  .item2 {
+    top: 15%;
+    left: 3%;
+    border-radius: 6px;
+  }
+
+  .item3 {
+    top: 15%;
+    left: 45%;
+    border-radius: 6px;
+  }
+
+  .item4 {
+    top: 6%;
+    left: 52%;
+    border-radius: 6px;
+  }
+
+
+  .content_wrapper {
+    padding-top: 23%;
+  }
+
+  .right_stats {
+    margin-top: -16%;
+  }
+
+  .right_stats_wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+  }
+
+  .heroSection {
+    height: auto;
+  }
+
+  .ball_image {
+    width: 85%;
+    top: -51%;
+  }
+
+   .Subtitle {
+    font-size: 16px;
+  }
+
+}
+
+
+@media (min-width: 1281px) {
+
+  .content_wrapper h1 {
+    font-weight: 500;
+    font-size: 2.5rem;
+  }
+
+  .item1 {
+    top: 6%;
+    left: -9%;
+    border-radius: 6px;
+  }
+
+  .item2 {
+    top: 15%;
+    left: 3%;
+    border-radius: 6px;
+  }
+
+  .item3 {
+    top: 15%;
+    left: 46%;
+    border-radius: 6px;
+  }
+
+  .item4 {
+    top: 6%;
+    left: 52%;
+    border-radius: 6px;
+  }
+
+  .ball_image {
+    width: 85%;
+    top: -51%;
+  }
+
+  .heroSection {
+    height: 78vh;
+  }
+
+  .content_wrapper {
+    padding-top: 16%;
+  }
+
+  .right_stats {
+    margin-top: -16%;
+  }
+
+  .right_stats_wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+  }
+
+  .mainTitle{
+    font-size: 3rem;
+  }
+
+  .Subtitle {
+    font-size: 18px;
+  }
+
+
+}
+
+
+@media (min-width: 1536px) {
+
+  .content_wrapper h1 {
+    font-size: 3.2rem;
+    font-weight: 500;
+  }
+
+
+  .item1 {
+    top: 6%;
+    left: -9%;
+    border-radius: 6px;
+  }
+
+  .item2 {
+    top: 15%;
+    left: 3%;
+    border-radius: 6px;
+  }
+
+  .item3 {
+    top: 15%;
+    left: 46%;
+    border-radius: 6px;
+  }
+
+  .item4 {
+    top: 6%;
+    left: 52%;
+    border-radius: 6px;
+  }
+
+  .ball_image {
+    width: 85%;
+    top: -51%;
+  }
+
+  .heroSection {
+   min-height: 80vh;
+   height: auto;
+  }
+
+  .content_wrapper {
+    padding-top: 13%;
+  }
+
+  .right_stats {
+    margin-top: -16%;
+  }
+
+  .right_stats_wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+  }
+
+  .Subtitle {
+    font-size: 18px;
+  }
+}

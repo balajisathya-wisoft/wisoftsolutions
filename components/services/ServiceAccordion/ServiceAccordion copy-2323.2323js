@@ -1,0 +1,138 @@
+"use client"
+
+import Image from "next/image"
+import { useEffect, useLayoutEffect, useRef, useState } from "react"
+import gsap from "gsap"
+import ScrollTrigger from "gsap/ScrollTrigger"
+import styles from "./ServiceAccordionSection.module.css"
+
+gsap.registerPlugin(ScrollTrigger)
+
+interface AccordionItemData {
+  id: number
+  Title: string
+  Content: string
+  ReadMoreLink?: string | null
+  Image?: {
+    data: {
+      attributes: {
+        url: string
+        name: string
+      }
+    } | null
+  }
+}
+
+interface ServiceAccordionProps {
+  title: string
+  intro: string
+  items: AccordionItemData[]
+}
+
+export default function ServiceAccordionSection({
+  title,
+  intro,
+  items,
+}: ServiceAccordionProps) {
+  const sectionRef = useRef<HTMLDivElement | null>(null)
+  const headingRef = useRef<HTMLHeadingElement | null>(null)
+  const [activeIndex, setActiveIndex] = useState(-1)
+
+  useEffect(() => {
+    if (!sectionRef.current) return
+
+    const sectionEl = sectionRef.current
+    const totalItems = items.length
+
+    ScrollTrigger.create({
+      trigger: sectionEl,
+      start: "top-=55 top",
+      end: () => `+=${(totalItems + 1) * window.innerHeight}`,
+      pin: true,
+      scrub: 1,
+      snap: {
+        snapTo: (value) => Math.round(value * totalItems) / totalItems,
+        duration: 0.6,
+        ease: "power2.out",
+      },
+      onUpdate: (self) => {
+        const progress = self.progress
+        const index = Math.floor(progress * totalItems)
+        if (index !== activeIndex && index < totalItems) {
+          setActiveIndex(index)
+        }
+      },
+      onLeave: () => setActiveIndex(-1),
+      onLeaveBack: () => setActiveIndex(-1),
+    })
+
+    return () => ScrollTrigger.getAll().forEach(trigger => trigger.kill())
+  }, [items])
+
+  useLayoutEffect(() => {
+    const ctx = gsap.context(() => {
+      if (headingRef.current) {
+        gsap.fromTo(
+          headingRef.current,
+          { y: 30, opacity: 0 },
+          {
+            y: 0,
+            opacity: 1,
+            duration: 0.6,
+            ease: "power2.out",
+            scrollTrigger: {
+              trigger: sectionRef.current,
+              start: "top center",
+              scrub: true,
+            },
+          }
+        )
+      }
+    }, sectionRef)
+    return () => ctx.revert()
+  }, [activeIndex])
+
+  return (
+    <section className={`${styles.stickyWrap} pb-10 lg:pb-12 bg-amber-100`}>
+      <div className="text-white px-4 md:px-10 pt-16 w-full">
+        <div className="xl:max-w-6xl 2xl:max-w-7xl mx-auto">
+          <h2 className="text-3xl md:text-4xl font-semibold mb-4 pb-4">{title}</h2>
+          <div
+            className="text-white-300 mb-10"
+            dangerouslySetInnerHTML={{ __html: intro }}
+          />
+        </div>
+      </div>
+
+      <div ref={sectionRef} className="max-w-7xl  mx-auto sticky top-20 px-4 md:px-10 min-h-[60vh] flex items-center justify-center">
+        {activeIndex !== -1 && (
+          <div className="transition-all duration-500 ease-in-out bg-[#0a0a17] p-6 rounded-md shadow-lg w-full">
+            <div className="md:flex md:items-start md:gap-8 py-10">
+              <div className="md:w-2/3 text-white space-y-4 text-sm md:text-base">
+                <h3 ref={headingRef} className="text-xl md:text-2xl font-semibold mb-4">
+                  {items[activeIndex].Title}
+                </h3>
+                <div dangerouslySetInnerHTML={{ __html: items[activeIndex].Content }} />
+              </div>
+              {items[activeIndex]?.Image?.data && (
+                <div className="md:w-1/3 mt-6 md:mt-0 shrink-0">
+                  <Image
+                    src={
+                      process.env.NEXT_PUBLIC_STRAPI_API_BASE
+                        ? `${process.env.NEXT_PUBLIC_STRAPI_API_BASE}${items[activeIndex].Image.data.attributes.url}`
+                        : items[activeIndex].Image.data.attributes.url
+                    }
+                    alt={items[activeIndex].Image.data.attributes.name}
+                    width={250}
+                    height={250}
+                    className="rounded-md mx-auto"
+                  />
+                </div>
+              )}
+            </div>
+          </div>
+        )}
+      </div>
+    </section>
+  )
+}

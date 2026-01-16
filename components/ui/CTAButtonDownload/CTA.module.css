@@ -1,0 +1,47 @@
+.cta_button_animation {
+  cursor: pointer;
+  background-color: #008BCE;
+  font-weight: 300;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cta_button_animation {
+  font-size: 12px;
+  font-weight: 300;
+}
+
+/* Tailwind CSS default breakpoints */
+@media (min-width: 640px) {
+  .cta_button_animation {
+    font-size: 14px;
+    font-weight: 300;
+  }
+}
+
+@media (min-width: 768px) {
+  .cta_button_animation {
+    font-size: 14px;
+    font-weight: 300;
+  }
+}
+
+@media (min-width: 1024px) {
+  .cta_button_animation {
+    font-size: 14px;
+    font-weight: 300;
+  }
+}
+
+@media (min-width: 1280px) {
+  .cta_button_animation {
+    font-size: 14px;
+    font-weight: 400;
+  }
+}
+
+@media (min-width: 1536px) {
+  .cta_button_animation {
+    font-size: 14px;
+    font-weight: 400;
+  }
+}

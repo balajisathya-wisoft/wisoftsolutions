@@ -1,0 +1,34 @@
+.blogs_Section {
+       background-color: var(--primary);
+}
+
+.blogs_Section h2 {
+       font-weight: 300;
+       font-size: 28px;
+}
+
+.btns {
+       cursor: pointer;
+}
+
+@media (min-width: 640px) {}
+
+@media (min-width: 768px) {}
+
+@media (min-width: 1024px) {}
+
+@media (min-width: 1280px) {
+
+       .blogs_Section h2 {
+              font-weight: 300;
+              font-size: 32px;
+       }
+}
+
+@media (min-width: 1536px) {
+
+       .blogs_Section h2 {
+              font-weight: 300;
+              font-size: 32px;
+       }
+}

@@ -1,0 +1,18 @@
+.wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.wrapper span{
+   font-size: 14px;
+}
+
+
+.icon_image {
+    width: 22px;
+    height: auto;
+    fill: #fff !important;
+}

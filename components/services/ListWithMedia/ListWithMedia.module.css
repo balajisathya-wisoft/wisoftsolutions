@@ -1,0 +1,77 @@
+.wrapper {
+    background-color: #0E0E1B;
+}
+
+.main_title {
+    font-size: 32px;
+    font-weight: 500;
+    color: #fff;
+}
+
+.tech_logo {
+    width: 100%;
+    height: auto;
+}
+
+.label_wrapper {
+    width: 100%;
+    text-align: start;
+}
+
+.label_wrapper p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #fff;
+}
+
+
+@media (min-width: 640px) {
+    .tech_logo {
+        width: 100%;
+        height: auto;
+    }
+}
+
+@media (min-width: 768px) {
+    .tech_logo {
+        width: 100%;
+        height: auto;
+    }
+
+    .label_wrapper p {
+        font-size: 18px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .tech_logo {
+        width: 100%;
+        height: auto;
+    }
+
+    .label_wrapper p {
+        font-size: 18px;
+    }
+}
+
+@media (min-width: 1280px) {
+    .tech_logo {
+        width: 100%;
+        height: auto;
+    }
+
+    .label_wrapper p {
+        font-size: 21px;
+    }
+}
+
+@media (min-width: 1536px) {
+    .tech_logo {
+        width: 100%;
+        height: auto;
+    }
+
+    .label_wrapper p {
+        font-size: 21px;
+    }
+}

@@ -1,0 +1,9 @@
+.insight_section{
+      background-color:var(--primary);
+}
+
+.insight_section h2{
+      font-size: 32px!important;
+      font-weight: 500!important;
+}
+

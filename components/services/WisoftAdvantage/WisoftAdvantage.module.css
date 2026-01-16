@@ -1,0 +1,42 @@
+.wrapper {
+
+  background-color: #0c0c15;
+  color: #fff;
+
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 600;
+
+}
+
+.grid {
+  display: grid;
+  gap: 24px;
+}
+
+.oneCol {
+  grid-template-columns: 1fr;
+}
+
+.twoCol {
+  grid-template-columns: 1fr 1fr;
+}
+
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.icon {
+  font-size: 20px;
+  color: #00b8f0;
+  margin-top: 4px;
+}
+
+.text {
+  font-size: 16px;
+  line-height: 1.6;
+}

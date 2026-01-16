@@ -1,0 +1,187 @@
+.case_study_section {
+  background-color: var(--primary);
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+ aspect-ratio: 1 / 1;
+}
+
+.card img {
+  
+  height: 100%;
+  width: 100%;
+}
+
+.textOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background: rgba(255, 255, 255, 1); 
+  color: black;
+  max-width: 85%;
+  z-index: 10;
+  height: 40%;
+  width: 70%;
+  border-bottom-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+.case_study_cover {
+  height: 100%;
+  width: 100%;
+  background-position: 60% 50%;
+  object-fit: cover;
+  object-position: 0% 0%;
+}
+
+.textOverlay p {
+  color: #000;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.textOverlay h3 {
+  font-size: 11px;
+  font-weight: 300;
+}
+
+.textOverlay h3 {
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.textOverlay a {
+  color: #000;
+}
+
+.info-card {
+  left: 0 !important;
+  bottom: 0 !important;
+}
+
+.read_more {
+  font-size: 11px;
+}
+
+
+/* Hide scrollbar but keep scroll functionality */
+.scrollbar_hide {
+  scrollbar-width: none;
+  /* Firefox */
+  -ms-overflow-style: none;
+  /* IE 10+ */
+}
+
+.scrollbar_hide::-webkit-scrollbar {
+  display: none;
+  /* Chrome, Safari, Opera */
+}
+
+
+.case_study_section h2 {
+  font-weight: 300;
+  font-size: 32px;
+}
+
+
+@media (min-width: 640px) {
+  .card img {
+    height: 400px;
+  }
+}
+
+@media (min-width: 768px) {
+  
+  .textOverlay h3 {
+    font-size: 14px;
+  }
+
+
+  .card img {
+    height: 300px;
+  }
+
+  .read_more {
+    font-size: 14px;
+  }
+
+}
+
+@media (min-width: 1024px) {
+
+  .card{
+     aspect-ratio:inherit;
+  }
+
+  .card img {
+    height: 400px;
+  }
+
+  .textOverlay h3 {
+    font-size: 14px;
+    font-weight: 300;
+  }
+
+  .case_study_cover {
+    height: 24rem !important;
+    width: 100%;
+  }
+}
+
+@media (min-width: 1280px) {
+
+  .card img {
+    height: 550px;
+  }
+
+  .case_study_section h2 {
+    font-weight: 300;
+    font-size: 32px;
+  }
+
+  .textOverlay h3 {
+    font-size: 24px;
+    font-weight: 300;
+  }
+
+  .textOverlay {
+    height: 40%;
+    width: 60%;
+  }
+
+  .case_study_cover {
+    height: 32rem;
+    width: 100%;
+  }
+
+}
+
+@media (min-width: 1536px) {
+
+  .card img {
+    height: 550px;
+  }
+
+  .case_study_section h2 {
+    font-weight: 300;
+    font-size: 32px;
+  }
+
+  .textOverlay h3 {
+    font-size: 21px;
+    font-weight: 500;
+  }
+
+  .textOverlay {
+    height: 12rem;
+    width: 24rem;
+    border-bottom-left-radius: 8px;
+  }
+
+  .case_study_cover {
+    height: 32rem !important;
+    width: 100%;
+  }
+}

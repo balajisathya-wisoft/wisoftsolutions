@@ -1,0 +1,79 @@
+.hero_section{
+    background-color:var(--primary);
+}
+
+.positioned_image {
+    position: absolute;
+  top: -10%;
+    left: 50%;
+    transform: translateX(-50%);
+    min-width: 800px;
+    width: 800px;
+    height: auto;
+    object-fit: contain;
+}
+
+.banner_main_text span {
+    color: #008BCE;
+}
+
+@media (max-width: 1200px) {
+ 
+    .positioned_image {
+        width: 600px;
+        min-width: 100px;
+        top: -10%;
+    }
+}
+
+@media (max-width: 992px) {
+
+    .hero_section{
+        padding-bottom: 3rem;
+    }
+    .positioned_image {
+        width: 600px;
+        min-width: 100px;
+        top: -6%;
+    }
+}
+
+@media (max-width: 768px) {
+    .positioned_image {
+        width: 600px;
+        min-width: 100px;
+        top: -6%;
+    }
+
+    .banner_main_text {
+        font-size: 34px;
+    }
+     .main_description {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 576px) {
+    .positioned_image {
+        width: 500px;
+        min-width: 100px;
+        top: -3%;
+    }
+
+    .banner_main_text {
+        font-size: 25px;
+    }
+
+    .main_description {
+        font-size: 14px;
+    }
+
+}
+
+@media (min-width: 1024px) and (max-width: 1299px) {
+
+    /* Your styles go here */
+    .form_grid {
+        padding: 0px !important;
+    }
+}

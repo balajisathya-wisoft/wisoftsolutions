@@ -1,0 +1,68 @@
+.accordin_item h3 {
+    position: relative;
+}
+
+.accordin_item h3:hover {
+    cursor: pointer;
+}
+
+.faq_section h2{
+    font-weight: 21px;
+}
+
+.accordin_item button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 2%;
+    height: 100%;
+    background-color: #008BCE;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+    z-index: 3;
+    transition: width 0.3s ease-in-out;
+}
+
+.accordin_item button:hover {
+    cursor: pointer;
+}
+
+.accordin_item button:hover::before {
+    width: 2.8%;
+    transition: width 0.3s ease-in-out;
+}
+
+.faq_section {
+    background-color: var(--primary);
+}
+
+
+.faq_section h2 {
+       font-weight: 300;
+       font-size: 32px;
+}
+
+
+
+@media (min-width: 640px) {}
+
+@media (min-width: 768px) {}
+
+@media (min-width: 1024px) {}
+
+@media (min-width: 1280px) {
+
+       .faq_section h2 {
+              font-weight: 300;
+              font-size: 32px;
+       }
+}
+
+@media (min-width: 1536px) {
+
+       .faq_section h2 {
+              font-weight: 300;
+              font-size: 32px;
+       }
+}

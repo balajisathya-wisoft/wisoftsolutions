@@ -1,0 +1,41 @@
+.card {
+  position: relative;
+  overflow: hidden;
+ 
+}
+
+.card img{
+  height: 450px;
+}
+
+.textOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background: white;
+  color: black;
+  max-width: 85%;
+  z-index: 10;
+  height: 40%;
+  width: 60%;
+}
+
+.textOverlay p{
+  color: #000;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.textOverlay h3{
+ font-size: 24px;
+ font-weight: 500;
+}
+
+.textOverlay a{
+  color: #000;
+}
+
+.info-card{
+  left: 0!important;
+  bottom: 0!important;
+}

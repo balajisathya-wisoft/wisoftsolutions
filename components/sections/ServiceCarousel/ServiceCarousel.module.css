@@ -1,0 +1,72 @@
+.wrapper {
+    background-color: var(--primary);
+}
+
+.swiperCard {
+    min-width: 300px;
+}
+
+.swiper-button-prev-service-custom,
+.swiper-button-next-service-custom:hover {
+    cursor: pointer;
+}
+
+.textBGWrapper {
+    position: absolute;
+    top: -3%;
+    right: 6%;
+}
+
+.textBG {
+    font-size: 80px;
+    opacity: 0.5;
+}
+
+/* Tailwind CSS default breakpoints */
+@media (min-width: 640px) {
+    .textBGWrapper {
+        position: absolute;
+        top: -11%;
+        right: 50%;
+        transform: translateX(50%);
+    }
+
+    .textBG {
+        font-size: 151px;
+        opacity: 0.5;
+    }
+}
+
+@media (min-width: 768px) {
+    .textBGWrapper {
+        position: absolute;
+        top: -14%;
+        right: 50%;
+        transform: translateX(50%);
+    }
+
+    .textBG {
+        font-size: 161px;
+        opacity: 0.5;
+    }
+}
+
+@media (min-width: 1024px) {
+    .wrapper {
+        display: none ;
+    }
+}
+
+@media (min-width: 1024px) and (max-width: 1366px) and (orientation: portrait) {
+    .wrapper{
+        display: block;
+    }
+}
+
+@media (min-width: 1280px) {
+    /* xl */
+}
+
+@media (min-width: 1536px) {
+    /* 2xl */
+}

@@ -1,0 +1,217 @@
+.wrapper {
+    background-color: var(--primary);
+}
+
+.content_wrapper {
+    height: 10rem;
+    width: 80%;
+    margin: auto;
+    position: relative;
+}
+
+.content_wrapper h2 {
+    font-size: 32px;
+}
+
+.content_wrapper h2 span {
+    color: #008BCE;
+}
+
+.wisoft_logo {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -15%);
+    min-width: 300px;
+}
+
+.wisoft_ball {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, 195%);
+    width: 68px;
+    height: auto;
+}
+
+.wisoft_logo_head {
+    width: 800px;
+    height: auto;
+}
+
+.subText {
+    font-size: 16px;
+}
+
+.highlightedStat {
+    font-size: 75px;
+}
+
+.wisoft_content {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -10%);
+}
+
+@media (min-width: 640px) {
+    .content_wrapper h2 {
+        font-size: 32px;
+    }
+
+    .content_wrapper {
+        height: 5rem;
+    }
+}
+
+@media (min-width: 768px) {
+
+    .highlightedStat {
+        font-size: 90px;
+    }
+
+    .content_wrapper h2 {
+        font-size: 34px;
+    }
+
+    .content_wrapper {
+        height: 20rem;
+    }
+
+    .wisoft_logo {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        min-width: 400px;
+    }
+
+    .wisoft_ball {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-45%, 109px);
+        width: 80px;
+    }
+
+    .wisoft_content {
+        transform: translate(-50%, -55%);
+    }
+
+
+
+}
+
+@media (min-width: 1024px) {
+
+    .highlightedStat {
+        font-size: 130px;
+    }
+
+
+    .content_wrapper h2 {
+        font-size: 34px;
+    }
+
+    .content_wrapper {
+        height: 5rem;
+    }
+
+    .wisoft_content {
+        transform: translate(-50%, -68%);
+    }
+
+    .wisoft_logo {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        min-width: 500px;
+    }
+
+    .wisoft_ball {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-25%, 138px);
+        width: 200px;
+    }
+}
+
+@media (min-width: 1280px) {
+
+    .content_wrapper {
+        height: 20rem;
+    }
+
+    .highlightedStat {
+        font-size: 180px;
+    }
+
+    .subText {
+        font-size: 40px;
+    }
+
+    .content_wrapper h2 {
+        font-size: 62px;
+    }
+
+    .wisoft_logo {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        min-width: 700px;
+    }
+
+    .wisoft_ball {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-3rem, 12rem);
+        width: 250px;
+    }
+
+}
+
+@media (min-width: 1536px) {
+    .content_wrapper {
+        height: 20rem;
+    }
+
+    .content_wrapper h2 {
+        font-size: 62px;
+    }
+
+    .content_wrapper h2 {
+        font-size: 62px;
+    }
+
+    .wisoft_logo {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        min-width: 700px;
+    }
+
+    .wisoft_ball {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-3rem, 12rem);
+        width: 250px;
+    }
+
+    .wisoft_ball img {
+        min-width: 120px;
+    }
+
+    .subText {
+        font-size: 42px;
+    }
+
+    .highlightedStat {
+        font-size: 200px;
+    }
+}

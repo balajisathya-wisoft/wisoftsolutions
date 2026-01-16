@@ -1,0 +1,111 @@
+.experience_banner {
+    background-color: var(--primary);
+}
+
+.main_text_left_side {
+    position: absolute;
+    bottom: -6px;
+    left: -39px;
+}
+
+.year_text_bottom_side {
+    position: absolute;
+    bottom: -21px;
+    right: 16px;
+    font-size: 29px;
+}
+
+.experience_main_number {
+    font-size: 12rem;
+}
+
+.experience_number_background {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+/* Tailwind CSS default breakpoints as media queries */
+@media (min-width: 640px) {
+    .left_blur_half_circle,.right_blur_half_circle{
+        width: 50px;
+        height: auto;
+    }
+}
+
+@media (min-width: 768px) {
+ 
+   .left_blur_half_circle,.right_blur_half_circle{
+        width: 50px;
+        height: auto;
+    }
+
+}
+
+@media (min-width: 1024px) {
+    .experience_main_number {
+        font-size: 17rem;
+    }
+
+    .main_text_left_side {
+        bottom: 53px;
+        left: -40px;
+    }
+
+    .year_text_bottom_side {
+        bottom: -9px;
+        right: 21px;
+        font-size: 29px;
+    }
+
+    .left_blur_half_circle,.right_blur_half_circle{
+        width: 100px;
+        height: auto;
+    }
+}
+
+@media (min-width: 1280px) {
+    .experience_main_number {
+        font-size: 17rem;
+    }
+
+    .main_text_left_side {
+        bottom: 53px;
+        left: -40px;
+    }
+
+    .year_text_bottom_side {
+        bottom: -9px;
+        right: 21px;
+        font-size: 29px;
+    }
+    .left_blur_half_circle,.right_blur_half_circle{
+        width: 100px;
+        height: auto;
+    }
+}
+
+@media (min-width: 1536px) {
+
+    /* 2xl */
+    .experience_main_number {
+        font-size: 17rem;
+    }
+
+    .main_text_left_side {
+        bottom: 53px;
+        left: -40px;
+    }
+
+    .year_text_bottom_side {
+        bottom: -9px;
+        right: 21px;
+        font-size: 29px;
+    }
+     .left_blur_half_circle,.right_blur_half_circle{
+        width: 100px;
+        height: auto;
+    }
+}

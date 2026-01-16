@@ -1,0 +1,52 @@
+.wrapper {
+   background-color: #090A0F;
+}
+
+
+.address {
+   line-height: 28px;
+}
+
+
+.services_wrapper a {
+   line-height: 28px;
+}
+
+.services_wrapper {
+   display: flex;
+   justify-content: start;
+   align-items: center;
+}
+
+/* Tailwind CSS default breakpoints for reference */
+@media (min-width: 640px) {
+   /* sm */
+}
+
+@media (min-width: 768px) {
+   /* md */
+}
+
+@media (min-width: 1024px) {
+   .services_wrapper {
+      display: flex;
+      justify-content: end;
+      text-align: right;
+   }
+}
+
+@media (min-width: 1280px) {
+   .services_wrapper {
+      display: flex;
+      justify-content: end;
+      text-align: right;
+   }
+}
+
+@media (min-width: 1536px) {
+   .services_wrapper {
+      display: flex;
+      justify-content: end;
+      text-align: right;
+   }
+}

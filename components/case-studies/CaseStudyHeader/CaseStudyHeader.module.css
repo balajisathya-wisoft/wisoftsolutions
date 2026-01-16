@@ -1,0 +1,53 @@
+.wrapper {
+    background-color: var(--primary);
+
+}
+
+.banner_main_text {
+    font-size: 2.5rem;
+}
+
+.featuredImage {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+@media (min-width: 640px) {
+    .banner_main_text {
+        font-size: 2.5rem;
+    }
+}
+
+@media (min-width: 768px) {
+    .banner_main_text {
+        font-size: 2.5rem;
+    }
+
+    .featuredImage {
+        height: 30vh;
+        max-height: 50vh;
+        object-fit: cover;
+    }
+}
+
+@media (min-width: 1024px) {
+    .banner_main_text {
+        font-size: 2.9rem;
+    }
+
+    .featuredImage {
+        height: 45vh;
+        max-height: 50vh;
+        object-fit: cover;
+    }
+}
+
+@media (min-width: 1280px) {
+    .banner_main_text {
+        font-size: 3.4rem;
+    }
+}
+
+@media (min-width: 1536px) {}

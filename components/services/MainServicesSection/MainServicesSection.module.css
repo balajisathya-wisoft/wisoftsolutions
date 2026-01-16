@@ -1,0 +1,14 @@
+@keyframes slideOutDownFade {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+}
+
+.animate-slideOutDownFade {
+  animation: slideOutDownFade 0.4s ease forwards;
+}

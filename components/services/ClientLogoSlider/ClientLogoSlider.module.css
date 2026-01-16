@@ -1,0 +1,44 @@
+.client_logo_slider {
+     background-color: var(--primary);
+}
+
+.client_wrapper {
+     border-radius: 8px;
+}
+
+
+.client_img {
+     width: 195px;
+     height: 100px;
+     object-fit: contain;
+     max-width: 100%;
+     max-height: 100%;
+}
+
+@media (min-width: 576px) {
+     .client_img {
+          width: 195px;
+          height: 100px;
+     }
+}
+
+@media (min-width: 768px) {
+     .client_img {
+          width: 195px;
+          height: 100px;
+     }
+}
+
+@media (min-width: 992px) {
+     .client_img {
+          width: 195px;
+          height: 100px;
+     }
+}
+
+@media (min-width: 1200px) {
+     .client_img {
+          width: 300px;
+          height: 100px;
+     }
+}

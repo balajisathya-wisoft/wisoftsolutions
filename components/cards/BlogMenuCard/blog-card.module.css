@@ -1,0 +1,14 @@
+.text_container{
+    padding-left: 0!important;
+}
+
+.read_more{
+    
+   background-color: var(--secondary);
+}
+
+
+.img{
+    width: 410px!important;
+    height: 260px!important;
+}

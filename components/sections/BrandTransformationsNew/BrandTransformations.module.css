@@ -1,0 +1,124 @@
+.wrapper {
+    background-color: var(--primary);
+}
+
+
+.maskedNumber {
+    font-size: 17rem;
+    font-weight: 900;
+    line-height: 1;
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    background-size: 300% auto;
+    background-repeat: no-repeat;
+    background-position: left center;
+    animation: scrollMask 10s linear infinite alternate;
+    font-weight: bold;
+    color: transparent;
+    -webkit-text-stroke: 6px white;
+    text-stroke: 4px white;
+    /* optional fallback */
+}
+
+.partnerLogo {
+    width: 120px !important;
+    height: auto;
+}
+
+.year {
+    bottom: 0rem;
+    right: 0rem;
+    transform: rotate(340deg);
+    font-size: 5rem;
+    font-weight: 200;
+    /* font-family: 'ILoveGlitter'; */
+}
+
+@keyframes scrollMask {
+    0% {
+        background-position: left center;
+    }
+
+    100% {
+        background-position: right center;
+    }
+}
+
+.backgroundImage {
+    height: 118% !important;
+    width: 100% !important;
+    left: 50% !important;
+    top: 50% !important;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+@media (min-width: 440px) {
+    .year {
+        bottom: -0.5rem;
+        right: 1rem;
+    }
+}
+
+@media (min-width: 550px) {
+    .year {
+        bottom: 0rem;
+        right: 5rem;
+    }
+}
+
+/* Tailwind CSS Breakpoints */
+@media (min-width: 640px) {
+    .year {
+        bottom: 1rem;
+        right: 7rem;
+        font-size: 7rem;
+    }
+
+    .maskedNumber {
+        font-size: 25rem;
+    }
+
+    .partnerLogo {
+        width: 120px;
+        height: auto;
+    }
+}
+
+@media (min-width: 768px) {
+    .year {
+        bottom: 1rem;
+        right: 7rem;
+        font-size: 7rem;
+    }
+
+    .maskedNumber {
+        font-size: 25rem;
+    }
+
+    .partnerLogo {
+        width: 120px;
+        height: auto;
+    }
+
+}
+
+@media (min-width: 1024px) {
+
+    .year {
+        bottom: 1rem;
+        right: 7rem;
+        font-size: 7rem;
+    }
+
+    .maskedNumber {
+        font-size: 25rem;
+    }
+
+    .partnerLogo {
+        width: 120px;
+        height: auto;
+    }
+
+}

@@ -1,0 +1,103 @@
+.form_wrapper {
+    max-width: 100%;
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.form_wrapper::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    /* cover the whole box */
+    border-radius: inherit;
+    /* match parent rounding */
+    padding: 3px;
+    /* border thickness */
+    background: linear-gradient(90deg, #fff, #004294);
+    /* border gradient */
+
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: destination-out;
+    mask-composite: exclude;
+
+    pointer-events: none;
+    /* avoid blocking inputs */
+    z-index: -1;
+    /* stay behind form content */
+}
+
+.form_controls {
+    position: relative;
+    padding-bottom: .6rem;
+}
+
+.error_wrapper {
+    position: absolute;
+    bottom: -12px;
+    left: 5px;
+
+}
+
+.error_wrapper p {
+    color: red;
+    font-size: 12px;
+}
+
+.form_button {
+    height: 2.5rem;
+    background-color: var(--secondary);
+}
+
+.form_button:active {
+    border: none;
+    outline: none;
+}
+
+.form_button:focus {
+    border: none;
+    outline: none;
+}
+
+.form_button:hover {
+    cursor: pointer;
+}
+
+.form_button:focus {
+    outline: none;
+}
+
+.custom_select {
+    font-size: 12px;
+    min-height: 100%;
+}
+
+
+/* Tablet and up (≥ 640px) */
+@media (min-width: 640px) {
+    .form-wrapper {
+        max-width: 100%;
+    }
+}
+
+/* Medium devices (≥ 768px) */
+@media (min-width: 768px) {
+    .form_wrapper {
+        max-width: 100%;
+    }
+}
+
+/* Large devices (≥ 1024px) */
+@media (min-width: 1024px) {
+    .form_wrapper {
+        max-width: 100%;
+    }
+}
+
+/* Extra large devices (≥ 1280px) */
+@media (min-width: 1280px) {}
+
+/* 2XL devices (≥ 1536px) */
+@media (min-width: 1536px) {}

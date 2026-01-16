@@ -1,0 +1,57 @@
+.text_card {
+       transition: all 3s ease;
+       height: 100%;
+       min-height: 200px;
+
+}
+
+.testimonials_wrapper {
+       background-color: var(--primary);
+
+}
+
+
+.testimonials_wrapper h2 {
+       font-weight: 300;
+       font-size: 32px;
+}
+
+.review_wrapper {
+       background-color: #2A2A35;
+}
+
+
+@media (min-width: 640px) {}
+
+@media (min-width: 768px) {}
+
+@media (min-width: 1024px) {
+
+       .p_btn,
+       .n_btn {
+              display: none;
+       }
+
+}
+
+@media (min-width: 1280px) {
+
+       .p_btn,
+       .n_btn {
+              display: none;
+       }
+
+
+       .testimonials_wrapper h2 {
+              font-weight: 300;
+              font-size: 32px;
+       }
+}
+
+@media (min-width: 1536px) {
+
+       .testimonials_wrapper h2 {
+              font-weight: 300;
+              font-size: 32px;
+       }
+}

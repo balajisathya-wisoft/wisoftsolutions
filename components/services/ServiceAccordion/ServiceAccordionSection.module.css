@@ -1,0 +1,34 @@
+.stickyWrap {
+  position: relative;
+  background-color: var(--primary);
+  height: auto;
+  overflow: visible;
+
+}
+
+.accordin_item_trigger:hover{
+  cursor: pointer;
+}
+
+/* Tailwind CSS default breakpoints as media queries */
+@media (min-width: 640px) {
+  /* sm */
+}
+
+@media (min-width: 768px) {
+  /* md */
+}
+
+@media (min-width: 1024px) {
+  .accordion_wrapper {
+    max-width:100%
+  }
+}
+
+@media (min-width: 1280px) {
+  /* xl */
+}
+
+@media (min-width: 1536px) {
+  /* 2xl */
+}

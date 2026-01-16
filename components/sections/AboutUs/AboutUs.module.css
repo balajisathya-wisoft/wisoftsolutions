@@ -1,0 +1,140 @@
+.wrapper {
+  background-color: var(--primary);
+  height: 100%;
+}
+
+.wisoft_logo {
+  opacity: 0;        /* hide it by default */
+  visibility: hidden; /* prevent it from blocking clicks */
+  transition: opacity 0.3s ease; /* optional fade-in */
+}
+
+.wrapper h2 {
+  font-weight: 300;
+  font-size: 24px;
+}
+
+@keyframes slowSpin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: slowSpin 12s linear infinite;
+}
+
+.headline {
+  font-size: 26px;
+  font-weight: 400;
+
+  width: 100%;
+}
+
+.headline span:nth-child(1) {
+  font-weight: 800;
+}
+
+.about_us_img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+
+
+@media (min-width: 640px) {
+
+
+  .headline {
+    font-size: 26px;
+  }
+}
+
+@media (min-width: 768px) {
+
+
+  .headline {
+    font-size: 28px;
+  }
+}
+
+@media (min-width: 1024px) {
+
+  .wrapper {
+    min-height: 100vh;
+  }
+
+
+  .headline {
+    width: 60%;
+    font-size: 32px;
+    margin-bottom: -110px;
+  }
+
+  .about_us_img {
+    width: 100%;
+  }
+}
+
+@media (min-width: 1280px) {
+
+  .wrapper h2 {
+    font-weight: 300;
+    font-size: 32px;
+  }
+
+
+  .headline {
+    font-size: 32px;
+    margin-bottom: -110px;
+    width: 60%;
+    margin-bottom: -110px;
+  }
+
+  .about_us_img {
+    width: 100%;
+  }
+}
+
+@media (min-width: 1536px) {
+
+  .wrapper h2 {
+    font-weight: 300;
+    font-size: 32px;
+  }
+
+
+  .headline {
+    font-size: 32px;
+    margin-bottom: -110px;
+    width: 60%;
+    margin-bottom: -110px;
+  }
+
+  .about_us_img {
+    width: 100%;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1366px) and (orientation: portrait) {
+  .wrapper {
+    min-height: 60vh !important;
+  }
+
+
+
+  .headline {
+    margin-bottom: 0;
+  }
+
+
+
+  .wisoft_logo {
+    display: none;
+  }
+}

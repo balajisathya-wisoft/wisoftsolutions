@@ -1,0 +1,8 @@
+.featured_image{
+    aspect-ratio: 1 / 1;
+  
+    height: auto;
+    width: 100%;
+    object-fit: cover;
+    object-position: 0 0;
+}

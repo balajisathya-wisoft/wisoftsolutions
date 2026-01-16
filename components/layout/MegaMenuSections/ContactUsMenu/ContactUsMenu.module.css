@@ -1,0 +1,52 @@
+.main_title {
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.address_title {
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.address {
+    line-height: 28px;
+}
+
+.email_wrapper {
+    margin-bottom: 6rem;
+}
+
+@media (min-width: 640px) {
+    .email_wrapper {}
+}
+
+@media (min-width: 768px) {
+    .email_wrapper {}
+}
+
+@media (min-width: 1024px) {
+    .wrapper {
+        padding-top: 1.5rem;
+        padding-bottom: 0.5rem;
+        padding-left: 0.8rem;
+    }
+}
+
+@media (min-width: 1280px) {
+    .wrapper {
+        padding-top: 2.5rem;
+        padding-bottom: 2.5rem;
+        padding-left: 5rem;
+    }
+
+    .email_wrapper {
+        margin-bottom: 3rem;
+    }
+}
+
+@media (min-width: 1636px) {
+    .email_wrapper {
+        margin-bottom: 6rem;
+    }
+}

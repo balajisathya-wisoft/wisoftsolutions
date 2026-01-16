@@ -1,0 +1,28 @@
+.wrapper {
+    background-color: #0E0E1B;
+}
+
+.main_title {
+    font-size: 30px;
+    font-weight: 500;
+    color: #fff;
+}
+
+@media (min-width: 640px) {}
+
+@media (min-width: 768px) {}
+
+@media (min-width: 1024px) {}
+
+@media (min-width: 1280px) {
+    .main_title {
+        font-size: 32px;
+    }
+
+}
+
+@media (min-width: 1536px) {
+    .main_title {
+        font-size: 32px;
+    }
+}

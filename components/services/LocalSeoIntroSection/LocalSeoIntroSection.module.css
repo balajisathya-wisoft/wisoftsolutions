@@ -1,0 +1,46 @@
+.section {
+  background-color:var(--primary);
+  color: #f8fafc;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 1.25rem;
+}
+
+.description {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: rgba(226, 232, 240, 0.95);
+}
+
+.description :global(a) {
+  color: #38bdf8;
+  text-decoration: underline;
+}
+
+.section .description img {
+  min-height: 300px;
+  max-height: 388px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 24px;
+}
+
+
+@media (min-width: 1280px) {
+
+  .title {
+    font-size: 32px;
+  }
+}
+
+@media (min-width: 1536px) {
+
+
+  .title {
+    font-size: 32px;
+  }
+}

@@ -1,0 +1,48 @@
+.wrapper{
+    background-color: #0E0E1B;
+}
+
+.main_title{
+    font-size: 30px;
+    font-weight: 500;
+    color: #fff;
+}
+
+.image_item{
+    width: 100px;
+    height: auto;
+    object-fit: contain;
+}
+
+.tech_title{
+    font-weight: 400;
+    font-size:  clamp(1rem, 1.5vw, 1.3rem);
+}
+
+
+@media (min-width: 640px) {}
+
+@media (min-width: 768px) {}
+
+@media (min-width: 1024px) {}
+
+@media (min-width: 1280px) {
+    .main_title {
+        font-size: 32px;
+    }
+
+    .section_title {
+        font-size: 24px;
+    }
+
+}
+
+@media (min-width: 1536px) {
+    .main_title {
+        font-size: 32px;
+    }
+
+    .section_title {
+        font-size: 24px;
+    }
+}

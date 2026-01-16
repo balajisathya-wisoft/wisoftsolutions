@@ -1,0 +1,43 @@
+@keyframes float {
+  0% {
+    transform: translateY(0) rotate(-12deg);
+  }
+
+  50% {
+    transform: translateY(-4px) rotate(-12deg);
+  }
+
+  100% {
+    transform: translateY(0) rotate(-12deg);
+  }
+}
+
+@keyframes float_mobile {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-4px) rotate(0deg);
+  }
+
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+}
+
+
+
+.animate_float {
+  animation: float_mobile 3s ease-in-out infinite;
+  transform: rotate(-18deg);
+}
+
+
+/* Tablet and up (≥ 640px) */
+@media (min-width: 640px) {
+  .animate_float {
+    animation: float 3s ease-in-out infinite;
+    transform: rotate(-18deg);
+  }
+}

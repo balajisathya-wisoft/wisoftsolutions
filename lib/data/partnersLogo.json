@@ -1,0 +1,33 @@
+{
+    "partners": [{
+             "id": 1,
+            "name": "Partner A",
+            "logoUrl": "/images/partners-logo/google.png",
+            "website": "https://partnerA.com"
+        },
+        {   
+             "id": 2,
+            "name": "Partner B",
+            "logoUrl": "/images/partners-logo/bni.png",
+            "website": "https://partnerB.com"
+        },
+        {    
+             "id": 3,
+            "name": "Partner C",
+            "logoUrl": "/images/partners-logo/mena.png",
+            "website": "https://partnerC.com"
+        },
+        {   
+             "id": 4,
+            "name": "Partner C",
+            "logoUrl": "/images/partners-logo/meta.png",
+            "website": "https://partnerC.com"
+        },
+        {   
+            "id": 5,
+            "name": "Partner C",
+            "logoUrl": "/images/partners-logo/oddo.png",
+            "website": "https://partnerC.com"
+        }
+    ]
+}

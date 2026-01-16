@@ -1,0 +1,460 @@
+{
+    "id": 1,
+    "title": "What it's like being at Wisoft",
+    "description": "<p>If you join Wisoft Solutions, you can expect a fast-paced, growing digital agency environment where you’ll get exposure to broad marketing work, be part of a team that values innovation and data, and have good opportunities for professional growth. At the same time, you’ll want to be comfortable with performance </p>",
+    "galleryImages": {
+        "data": [
+            {
+                "id": 49,
+                "attributes": {
+                    "name": "Rectangle 137.webp",
+                    "alternativeText": "test",
+                    "caption": "test",
+                    "width": 273,
+                    "height": 210,
+                    "formats": {
+                        "thumbnail": {
+                            "ext": ".webp",
+                            "url": "/uploads/thumbnail_Rectangle_137_b931ae0454.webp",
+                            "hash": "thumbnail_Rectangle_137_b931ae0454",
+                            "mime": "image/webp",
+                            "name": "thumbnail_Rectangle 137.webp",
+                            "path": null,
+                            "size": 4.12,
+                            "width": 203,
+                            "height": 156
+                        }
+                    },
+                    "hash": "Rectangle_137_b931ae0454",
+                    "ext": ".webp",
+                    "mime": "image/webp",
+                    "size": 7.06,
+                    "url": "/uploads/Rectangle_137_b931ae0454.webp",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2025-07-10T08:40:58.797Z",
+                    "updatedAt": "2025-07-21T04:04:20.020Z"
+                }
+            },
+            {
+                "id": 50,
+                "attributes": {
+                    "name": "Rectangle 139.webp",
+                    "alternativeText": null,
+                    "caption": null,
+                    "width": 110,
+                    "height": 314,
+                    "formats": {
+                        "thumbnail": {
+                            "ext": ".webp",
+                            "url": "/uploads/thumbnail_Rectangle_139_a60f51a59f.webp",
+                            "hash": "thumbnail_Rectangle_139_a60f51a59f",
+                            "mime": "image/webp",
+                            "name": "thumbnail_Rectangle 139.webp",
+                            "path": null,
+                            "size": 2.84,
+                            "width": 55,
+                            "height": 156
+                        }
+                    },
+                    "hash": "Rectangle_139_a60f51a59f",
+                    "ext": ".webp",
+                    "mime": "image/webp",
+                    "size": 7.55,
+                    "url": "/uploads/Rectangle_139_a60f51a59f.webp",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2025-07-10T08:40:59.340Z",
+                    "updatedAt": "2025-07-10T08:40:59.340Z"
+                }
+            },
+            {
+                "id": 51,
+                "attributes": {
+                    "name": "Rectangle 134.webp",
+                    "alternativeText": null,
+                    "caption": null,
+                    "width": 158,
+                    "height": 390,
+                    "formats": {
+                        "thumbnail": {
+                            "ext": ".webp",
+                            "url": "/uploads/thumbnail_Rectangle_134_48364e4b8d.webp",
+                            "hash": "thumbnail_Rectangle_134_48364e4b8d",
+                            "mime": "image/webp",
+                            "name": "thumbnail_Rectangle 134.webp",
+                            "path": null,
+                            "size": 2.63,
+                            "width": 63,
+                            "height": 156
+                        }
+                    },
+                    "hash": "Rectangle_134_48364e4b8d",
+                    "ext": ".webp",
+                    "mime": "image/webp",
+                    "size": 9.11,
+                    "url": "/uploads/Rectangle_134_48364e4b8d.webp",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2025-07-10T08:40:59.361Z",
+                    "updatedAt": "2025-07-10T08:40:59.361Z"
+                }
+            },
+            {
+                "id": 52,
+                "attributes": {
+                    "name": "Rectangle 140.webp",
+                    "alternativeText": null,
+                    "caption": null,
+                    "width": 273,
+                    "height": 345,
+                    "formats": {
+                        "thumbnail": {
+                            "ext": ".webp",
+                            "url": "/uploads/thumbnail_Rectangle_140_d7176f2498.webp",
+                            "hash": "thumbnail_Rectangle_140_d7176f2498",
+                            "mime": "image/webp",
+                            "name": "thumbnail_Rectangle 140.webp",
+                            "path": null,
+                            "size": 5.26,
+                            "width": 123,
+                            "height": 156
+                        }
+                    },
+                    "hash": "Rectangle_140_d7176f2498",
+                    "ext": ".webp",
+                    "mime": "image/webp",
+                    "size": 15.18,
+                    "url": "/uploads/Rectangle_140_d7176f2498.webp",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2025-07-10T08:40:59.391Z",
+                    "updatedAt": "2025-07-10T08:40:59.391Z"
+                }
+            },
+            {
+                "id": 53,
+                "attributes": {
+                    "name": "Rectangle 138.webp",
+                    "alternativeText": null,
+                    "caption": null,
+                    "width": 273,
+                    "height": 390,
+                    "formats": {
+                        "thumbnail": {
+                            "ext": ".webp",
+                            "url": "/uploads/thumbnail_Rectangle_138_959b38e604.webp",
+                            "hash": "thumbnail_Rectangle_138_959b38e604",
+                            "mime": "image/webp",
+                            "name": "thumbnail_Rectangle 138.webp",
+                            "path": null,
+                            "size": 3.68,
+                            "width": 109,
+                            "height": 156
+                        }
+                    },
+                    "hash": "Rectangle_138_959b38e604",
+                    "ext": ".webp",
+                    "mime": "image/webp",
+                    "size": 13.88,
+                    "url": "/uploads/Rectangle_138_959b38e604.webp",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2025-07-10T08:40:59.408Z",
+                    "updatedAt": "2025-07-10T08:40:59.408Z"
+                }
+            },
+            {
+                "id": 54,
+                "attributes": {
+                    "name": "Rectangle 135.webp",
+                    "alternativeText": null,
+                    "caption": null,
+                    "width": 273,
+                    "height": 276,
+                    "formats": {
+                        "thumbnail": {
+                            "ext": ".webp",
+                            "url": "/uploads/thumbnail_Rectangle_135_6578227b05.webp",
+                            "hash": "thumbnail_Rectangle_135_6578227b05",
+                            "mime": "image/webp",
+                            "name": "thumbnail_Rectangle 135.webp",
+                            "path": null,
+                            "size": 6.25,
+                            "width": 154,
+                            "height": 156
+                        }
+                    },
+                    "hash": "Rectangle_135_6578227b05",
+                    "ext": ".webp",
+                    "mime": "image/webp",
+                    "size": 15.27,
+                    "url": "/uploads/Rectangle_135_6578227b05.webp",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2025-07-10T08:40:59.413Z",
+                    "updatedAt": "2025-07-10T08:40:59.413Z"
+                }
+            },
+            {
+                "id": 43,
+                "attributes": {
+                    "name": "Rectangle 137.webp",
+                    "alternativeText": null,
+                    "caption": null,
+                    "width": 273,
+                    "height": 210,
+                    "formats": {
+                        "thumbnail": {
+                            "ext": ".webp",
+                            "url": "/uploads/thumbnail_Rectangle_137_94219e9a25.webp",
+                            "hash": "thumbnail_Rectangle_137_94219e9a25",
+                            "mime": "image/webp",
+                            "name": "thumbnail_Rectangle 137.webp",
+                            "path": null,
+                            "size": 4.12,
+                            "width": 203,
+                            "height": 156
+                        }
+                    },
+                    "hash": "Rectangle_137_94219e9a25",
+                    "ext": ".webp",
+                    "mime": "image/webp",
+                    "size": 7.06,
+                    "url": "/uploads/Rectangle_137_94219e9a25.webp",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2025-07-10T08:40:12.690Z",
+                    "updatedAt": "2025-07-10T08:40:12.690Z"
+                }
+            },
+            {
+                "id": 44,
+                "attributes": {
+                    "name": "Rectangle 139.webp",
+                    "alternativeText": null,
+                    "caption": null,
+                    "width": 110,
+                    "height": 314,
+                    "formats": {
+                        "thumbnail": {
+                            "ext": ".webp",
+                            "url": "/uploads/thumbnail_Rectangle_139_f64979668c.webp",
+                            "hash": "thumbnail_Rectangle_139_f64979668c",
+                            "mime": "image/webp",
+                            "name": "thumbnail_Rectangle 139.webp",
+                            "path": null,
+                            "size": 2.84,
+                            "width": 55,
+                            "height": 156
+                        }
+                    },
+                    "hash": "Rectangle_139_f64979668c",
+                    "ext": ".webp",
+                    "mime": "image/webp",
+                    "size": 7.55,
+                    "url": "/uploads/Rectangle_139_f64979668c.webp",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2025-07-10T08:40:12.731Z",
+                    "updatedAt": "2025-07-10T08:40:12.731Z"
+                }
+            },
+            {
+                "id": 45,
+                "attributes": {
+                    "name": "Rectangle 134.webp",
+                    "alternativeText": null,
+                    "caption": null,
+                    "width": 158,
+                    "height": 390,
+                    "formats": {
+                        "thumbnail": {
+                            "ext": ".webp",
+                            "url": "/uploads/thumbnail_Rectangle_134_5da56b658c.webp",
+                            "hash": "thumbnail_Rectangle_134_5da56b658c",
+                            "mime": "image/webp",
+                            "name": "thumbnail_Rectangle 134.webp",
+                            "path": null,
+                            "size": 2.63,
+                            "width": 63,
+                            "height": 156
+                        }
+                    },
+                    "hash": "Rectangle_134_5da56b658c",
+                    "ext": ".webp",
+                    "mime": "image/webp",
+                    "size": 9.11,
+                    "url": "/uploads/Rectangle_134_5da56b658c.webp",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2025-07-10T08:40:12.786Z",
+                    "updatedAt": "2025-07-10T08:40:12.786Z"
+                }
+            },
+            {
+                "id": 46,
+                "attributes": {
+                    "name": "Rectangle 140.webp",
+                    "alternativeText": null,
+                    "caption": null,
+                    "width": 273,
+                    "height": 345,
+                    "formats": {
+                        "thumbnail": {
+                            "ext": ".webp",
+                            "url": "/uploads/thumbnail_Rectangle_140_ebe921e43e.webp",
+                            "hash": "thumbnail_Rectangle_140_ebe921e43e",
+                            "mime": "image/webp",
+                            "name": "thumbnail_Rectangle 140.webp",
+                            "path": null,
+                            "size": 5.26,
+                            "width": 123,
+                            "height": 156
+                        }
+                    },
+                    "hash": "Rectangle_140_ebe921e43e",
+                    "ext": ".webp",
+                    "mime": "image/webp",
+                    "size": 15.18,
+                    "url": "/uploads/Rectangle_140_ebe921e43e.webp",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2025-07-10T08:40:12.789Z",
+                    "updatedAt": "2025-07-10T08:40:12.789Z"
+                }
+            },
+            {
+                "id": 47,
+                "attributes": {
+                    "name": "Rectangle 135.webp",
+                    "alternativeText": null,
+                    "caption": null,
+                    "width": 273,
+                    "height": 276,
+                    "formats": {
+                        "thumbnail": {
+                            "ext": ".webp",
+                            "url": "/uploads/thumbnail_Rectangle_135_c0b9a79ef8.webp",
+                            "hash": "thumbnail_Rectangle_135_c0b9a79ef8",
+                            "mime": "image/webp",
+                            "name": "thumbnail_Rectangle 135.webp",
+                            "path": null,
+                            "size": 6.25,
+                            "width": 154,
+                            "height": 156
+                        }
+                    },
+                    "hash": "Rectangle_135_c0b9a79ef8",
+                    "ext": ".webp",
+                    "mime": "image/webp",
+                    "size": 15.27,
+                    "url": "/uploads/Rectangle_135_c0b9a79ef8.webp",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2025-07-10T08:40:12.806Z",
+                    "updatedAt": "2025-07-10T08:40:12.806Z"
+                }
+            },
+            {
+                "id": 48,
+                "attributes": {
+                    "name": "Rectangle 138.webp",
+                    "alternativeText": null,
+                    "caption": null,
+                    "width": 273,
+                    "height": 390,
+                    "formats": {
+                        "thumbnail": {
+                            "ext": ".webp",
+                            "url": "/uploads/thumbnail_Rectangle_138_a2aa12dcc0.webp",
+                            "hash": "thumbnail_Rectangle_138_a2aa12dcc0",
+                            "mime": "image/webp",
+                            "name": "thumbnail_Rectangle 138.webp",
+                            "path": null,
+                            "size": 3.68,
+                            "width": 109,
+                            "height": 156
+                        }
+                    },
+                    "hash": "Rectangle_138_a2aa12dcc0",
+                    "ext": ".webp",
+                    "mime": "image/webp",
+                    "size": 13.88,
+                    "url": "/uploads/Rectangle_138_a2aa12dcc0.webp",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2025-07-10T08:40:12.821Z",
+                    "updatedAt": "2025-07-10T08:40:12.821Z"
+                }
+            },
+            {
+                "id": 9,
+                "attributes": {
+                    "name": "image-two.webp",
+                    "alternativeText": null,
+                    "caption": null,
+                    "width": 1000,
+                    "height": 667,
+                    "formats": {
+                        "small": {
+                            "ext": ".webp",
+                            "url": "/uploads/small_image_two_d3119d2838.webp",
+                            "hash": "small_image_two_d3119d2838",
+                            "mime": "image/webp",
+                            "name": "small_image-two.webp",
+                            "path": null,
+                            "size": 10.76,
+                            "width": 500,
+                            "height": 334
+                        },
+                        "medium": {
+                            "ext": ".webp",
+                            "url": "/uploads/medium_image_two_d3119d2838.webp",
+                            "hash": "medium_image_two_d3119d2838",
+                            "mime": "image/webp",
+                            "name": "medium_image-two.webp",
+                            "path": null,
+                            "size": 16.83,
+                            "width": 750,
+                            "height": 500
+                        },
+                        "thumbnail": {
+                            "ext": ".webp",
+                            "url": "/uploads/thumbnail_image_two_d3119d2838.webp",
+                            "hash": "thumbnail_image_two_d3119d2838",
+                            "mime": "image/webp",
+                            "name": "thumbnail_image-two.webp",
+                            "path": null,
+                            "size": 4.08,
+                            "width": 234,
+                            "height": 156
+                        }
+                    },
+                    "hash": "image_two_d3119d2838",
+                    "ext": ".webp",
+                    "mime": "image/webp",
+                    "size": 25.66,
+                    "url": "/uploads/image_two_d3119d2838.webp",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2025-07-07T10:54:15.052Z",
+                    "updatedAt": "2025-07-07T10:54:15.052Z"
+                }
+            }
+        ]
+    }
+}

@@ -1,0 +1,23 @@
+.wrapper {}
+
+.benafitsItem {
+    min-height: 100px;
+}
+
+@media (min-width: 640px) {
+    .benafitsItem {
+        min-height: 130px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .benafitsItem {
+        min-height: 130px;
+    }
+}
+
+@media (min-width: 1280px) {
+    .benafitsItem {
+        min-height: 130px;
+    }
+}

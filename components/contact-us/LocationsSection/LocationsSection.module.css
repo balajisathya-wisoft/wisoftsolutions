@@ -1,0 +1,54 @@
+.wrapper {
+    background-color: var(--primary);
+}
+
+.mapBtn {
+    font-size: 14px;
+    font-weight: 400;
+}
+
+@media (min-width: 640px) {
+    /* Tailwind 'sm' breakpoint */
+}
+
+@media (min-width: 768px) {
+    /* Tailwind 'md' breakpoint */
+}
+
+@media (min-width: 1024px) {
+    /* Tailwind 'lg' breakpoint */
+}
+
+@media (min-width: 1280px) {
+    .wrapper h3 {
+        font-size: 16px;
+        font-weight: 600;
+    }
+
+    .address_txt {
+        font-size: 14px;
+        font-weight: 400;
+    }
+
+    .mapBtn {
+        font-size: 11px;
+        font-weight: 400;
+    }
+}
+
+@media (min-width: 1536px) {
+    .wrapper h3 {
+        font-size: 16px;
+        font-weight: 600;
+    }
+
+    .address_txt {
+        font-size: 14px;
+        font-weight: 400;
+    }
+
+    .mapBtn {
+        font-size: 14px;
+        font-weight: 400;
+    }
+}
